@@ -1,8 +1,22 @@
 <!-- export-addons-octowow -->
-# Chattynator - OctoWoW Forever
+# Chattynator — OctoWoW Forever
 
-Sauvegarde personnelle. Les droits restent a leurs auteurs (voir les fichiers LICENSE / .toc).
+Remplacement de la fenêtre de discussion.
 
-Installation : copier ces dossiers dans `_forever_\Interface\AddOns`
+## Installation
 
-- `Chattynator`
+1. Télécharger le dépôt (**Code → Download ZIP**) et le décompresser.
+2. Copier le dossier `Chattynator` dans `_forever_\Interface\AddOns`.
+3. Relancer complètement le jeu.
+
+Client visé : OctoWoW Forever.
+
+## Crédits
+
+plusmouse — version 250
+
+## Licence
+
+All Rights Reserved (voir `Chattynator/LICENSE`).
+
+Voir [CHANGELOG.md](CHANGELOG.md).
